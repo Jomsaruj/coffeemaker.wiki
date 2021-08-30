@@ -1,8 +1,8 @@
 ## Test Suits
 
-* [Add Recipe Function](../../wiki/Requirements)
-* [Delete Recipe Function](../../wiki/Requirements)
-* [Edit Recipe Function](../../wiki/Requirements)
-* [Add Inventory Function](../../wiki/Requirements)
-* [Check Inventory Function](../../wiki/Requirements)
-* [Purchase beverage Function](../../wiki/Requirements)
+* [Add Recipe](../../wiki/Requirements)
+* [Delete Recipe](../../wiki/Requirements)
+* [Edit Recipe](../../wiki/Requirements)
+* [Add Inventory](../../wiki/Requirements)
+* [Check Inventory](../../wiki/Requirements)
+* [Purchase beverage](../../wiki/Requirements)
