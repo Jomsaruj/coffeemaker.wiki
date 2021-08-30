@@ -1,2 +1,6 @@
-| Test Case ID   | Test Case Name| Description|Expected Result|Actual Result|Status|
+| Test ID   | Test Case Name| Description|Expected Result|Actual Result|Status|
 |----------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|    1     |
+|    2     |
+|    3     |
+|    4     |
