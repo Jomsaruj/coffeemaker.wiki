@@ -2,7 +2,7 @@ There are six different functionality on CoffeeMaker application. For this reaso
 
 ## Test Suits
 
-* [Add Recipe](../../wiki/Test%20case%20for%20add%20recipe)
+* [Add Recipe](../wiki/Test%20case%20for%20add%20recipe)
 * [Delete Recipe](../../wiki/Requirements)
 * [Edit Recipe](../../wiki/Requirements)
 * [Add Inventory](../../wiki/Requirements)
