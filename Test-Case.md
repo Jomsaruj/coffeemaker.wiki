@@ -1,6 +1,6 @@
-## Test Suits
+There are six different functionality on CoffeeMaker application. For this reason, I have divide all test cases into each suit so we can easily observe each test case.
 
-There are six different functionality on CoffeeMaker application. For this reason, I have divide all test cases into each suit.
+## Test Suits
 
 * [Add Recipe](../../wiki/Requirements)
 * [Delete Recipe](../../wiki/Requirements)
