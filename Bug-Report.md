@@ -1,4 +1,4 @@
-1. [Add Recipe     ->  user can add more than 3 recipes](../../wiki/#defect%201)
+1. [Add Recipe     ->  user can add more than 3 recipes](../wiki/defect%201)
 2. [Delete Recipe  ->  once user delete a recipe, that recipe is still exist](../wiki/#defect%202)
 3. [Edit Recipe  ->  recipe name change to empty string after edit](../wiki/#defect%203)
 4. [Edit Recipe  ->  user can edit deleted recipe](../wiki/#defect%204)
