@@ -1,8 +1,8 @@
-| Title  | Add Recipe -> user can add more than 3 recipes |
+| Title  | Add Inventory -> sugar amount accept negative input |
 |:----------:|:-------:|
 |    Step to reproduce    | |
-|    Expected Result    | |
-|    Actual Result   | |
+|    Expected Result    | program should throw Inventory Exception|
+|    Actual Result   | no error throw |
 |    Test Environment  | macOS Catalina version 10.15.7 |
-|    Priority   | |
+|    Priority   | high|
 |    Type   | Functional|
