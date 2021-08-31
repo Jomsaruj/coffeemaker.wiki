@@ -1,8 +1,8 @@
-| Title  | Add Recipe -> user can add more than 3 recipes |
+| Title  | Delete Recipe -> once user delete a recipe, that recipe is still exist |
 |:----------:|:-------:|
 |    Step to reproduce    | |
-|    Expected Result    | |
-|    Actual Result   | |
+|    Expected Result    | Deleted recipe should be gone from recipe book after delete|
+|    Actual Result   | Deleted recipe is still in the system after delete|
 |    Test Environment  | macOS Catalina version 10.15.7 |
-|    Priority   | |
+|    Priority   | high|
 |    Type   | Functional|
