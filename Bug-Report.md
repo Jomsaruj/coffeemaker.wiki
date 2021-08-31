@@ -1,5 +1,4 @@
 * [Add Recipe     ->  user can add more than 3 recipes]()
-* [Add Recipe     ->  user can select invalid recipe from recipe book]()
 * [Delete Recipe  ->  once user delete a recipe, that recipe is still exist]()
 * [Edit Recipe  ->  recipe name change to empty string after edit]()
 * [Edit Recipe  ->  user can edit deleted recipe]()
