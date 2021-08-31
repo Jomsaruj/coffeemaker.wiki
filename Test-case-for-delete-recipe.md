@@ -1,5 +1,5 @@
 | Test ID   | Test Case Name| Description|Expected Result|Actual Result|Status|
 |:----------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|    5     | testDeleteValidRecipe | Add a new valid recipe to the system|The recipe is added to the system and addRecipe(Recipe r) return True|Same as expected result|pass|
-|    6     | testDeleteEmptySlotRecipe | Add 3 valid recipes to the system| Those 3 recipes is added to the system and addRecipe(Recipe r) return True|Same as expected result|pass|
-|    7     | testDeleteDeletedRecipe | Add 4 valid recipes to the system| First 3 recipes is added to the system but the fourth recipe is not add and addRecipe(Recipe r) return True|Fourth recipe is added and addRecipe(Recipe r) return True|Fail|
+|    5     | testDeleteValidRecipe |Given CoffeeMaker with 3 recipes in the system, then we delete the first recipe (at index 0)|deleteRecipe(int recipeToDelete) should return deleted recipe name. In this case it should return "Coffee"|Same as expected result|pass|
+|    6     | testDeleteEmptySlotRecipe | Given CoffeeMaker without any recipe in the system, then we delete the first one (at index 0)| deleteRecipe(int recipeToDelete) should return deleted recipe name. In this case there are no recipe so it should return null |Same as expected result|pass|
+|    7     | testDeleteDeletedRecipe | Given CoffeeMaker with 1 recipe in the system, then we delete that recipe. After that we try to delete that index again| deleteRecipe(int recipeToDelete) should return deleted recipe name. In this case there are no recipe, because we already delete it so it should return null|deleteRecipe(int recipeToDelete) return empty string|Fail|
