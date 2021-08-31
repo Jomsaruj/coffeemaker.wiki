@@ -16,3 +16,7 @@ Test Cases for class Recipe - RecipeTest.java
 |    53     | testInputNegativeChocolate| create new recipe with negative integer for chocolate|RecipeException|Same as expected result|pass|
 |    54     | testEquals| Check weather 2 recipe with same name are equal |true|Same as expected result|pass|
 |    55     | testNotEquals| Check weather 2 recipe with different name are equal|false|Same as expected result|pass|
+
+Something that we could test more
+* Extreme value
+* Blank
