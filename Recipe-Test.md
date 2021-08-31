@@ -17,6 +17,6 @@ Test Cases for class Recipe - RecipeTest.java
 |    54     | testEquals| Check weather 2 recipe with same name are equal |true|Same as expected result|pass|
 |    55     | testNotEquals| Check weather 2 recipe with different name are equal|false|Same as expected result|pass|
 
-Something that we could test more
+Test case that could add later
 * Extreme value
 * Blank
