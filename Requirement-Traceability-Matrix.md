@@ -9,6 +9,6 @@
 |    7     | Add inventory | Unit of inventory must be positive integer |12 - 15 , 17 - 28|
 |    8     | Add inventory | Inventory must add to the current amount |16|
 |    9     | check inventory | show listing of inventory |29-35|
-|    10    | purchase beverage | check if there are enough money and ingredient before make a beverage |31-36|
+|    10    | purchase | check if there are enough money and ingredient before make a beverage |31-36|
 
 
