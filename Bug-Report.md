@@ -2,6 +2,6 @@
 * [Delete Recipe  ->  once user delete a recipe, that recipe is still exist]()
 * [Edit Recipe  ->  recipe name change to empty string after edit]()
 * [Edit Recipe  ->  user can edit deleted recipe]()
-* [Add Inventory  ->  can not add sugar amount with positive integer]()
+* [Add Inventory  ->  can not add sugar amount]()
 * [Add Inventory  ->  sugar amount accept negative input]()
 * [Check Inventory  ->  amount of coffee is miscalculate after purchase]()
