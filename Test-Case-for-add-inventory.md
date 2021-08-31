@@ -2,7 +2,7 @@
 |:----------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |    12     | testAddValidCoffeeAmt |add well-formed quantities to coffee|do not get an exception trying to read the inventory quantities|Same as expected result|pass|
 |    13     | testAddValidMilkAmt | add well-formed quantities to milk| do not get an exception trying to read the inventory quantities |Same as expected result|pass|
-|    14     | testAddValidSugarAmt | add well-formed quantities to Sugar | do not get an exception trying to read the inventory quantities|InventoryException throw|Fail|
+|    14     | testAddValidSugarAmt | add well-formed quantities to Sugar | do not get an exception trying to read the inventory quantities|InventoryException throw|fail|
 |    15     | testAddValidChocolateAmt | add well-formed quantities to chocolate| do not get an exception trying to read the inventory quantities |Same as expected result|pass|
 |    16     | testInventoryIsAddToCurrent | Given a CoffeeMaker with the default inventory then we add well-formed quantities to coffee and observe current inventory| Since default inventory is 15, once we add 5 to inventory it should become 20|Same as expected result|pass|
 |    17     | testAddDecimalCoffeeAmt | add decimal quantities to coffee| Should throws InventoryException|Same as expected result|pass|
