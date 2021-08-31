@@ -6,5 +6,5 @@ There are six different functionality on CoffeeMaker application. For this reaso
 * [Delete Recipe](../wiki/Test%20case%20for%20delete%20recipe)
 * [Edit Recipe](../wiki/Test%20case%20for%20edit%20recipe)
 * [Add Inventory](../wiki/Test%20case%20for%20add%20inventory)
-* [Check Inventory](../../wiki/Requirements)
+* [Check Inventory](../wiki/Test%20case%20for%20check%20inventory)
 * [Purchase beverage](../../wiki/Requirements)
