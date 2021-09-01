@@ -2,9 +2,9 @@ Welcome to the coffeemaker wiki!
 
 ## Assignment Report 2 - code coverage by JaCoCo
 
-* [JaCoCo test report version 1 (before add test cases)](../../wiki/Before%20add%20test%20cases)
-* [JaCoCo test report version 2 (after add test cases)](../../wiki/After%20add%20test%20cases)
-* [Instruction how to generate JaCoCo report](../../wiki/How%20to%20generate%20JaCoCo%20report)
+* [JaCoCo test report version 1 (before add test cases)](../wiki/Before%20add%20test%20cases)
+* [JaCoCo test report version 2 (after add test cases)](../wiki/After%20add%20test%20cases)
+* [Instruction how to generate JaCoCo report](../wiki/How%20to%20generate%20JaCoCo%20report)
 
 ## Assignment Report 1 - create unit tests
 * [Test Cases Listing](../wiki/Test%20Case)
