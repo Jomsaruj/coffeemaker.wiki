@@ -16,4 +16,20 @@ sdk install gradle
 brew install gradle
 ```
 
+## Build test
+
+It is necessary to run all test file before generate coverage test report. Here is how to build `CoffeMakerTest.java` and `RecipeTest.java` in one command
+
+```
+gradle test
+```
+
+## Generate test report
+
+After build all test file, you are now be able to generate JaCoCo test report.
+
+```
+gradle jacocoTestReport
+```
+
 
