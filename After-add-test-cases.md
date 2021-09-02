@@ -4,7 +4,7 @@ The following JaCoCo test report is generated `AFTER` add more test cases
 
 As you can see now my unit test cover `100%` of instructions and branches for both `CoffeeMaker` and `Inventory` class
 
-Here is the list of added test cases  testSetInventoryToZero
+Here is the list of added test cases 
 
 | Test ID   | Test Case Name| Description|Expected Result|Actual Result|Status|
 |:----------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
