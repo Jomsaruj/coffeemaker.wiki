@@ -32,4 +32,6 @@ After build all test file, you are now be able to generate JaCoCo test report.
 gradle jacocoTestReport
 ```
 
+you can now look at `report.html` in build directory
+
 
