@@ -11,3 +11,5 @@ Area where my test is not cover is in method `makeCoffee(int, int)`. I have to a
 On the other hand, unit test for class `Inventory` cover 100% of all instruction, but it cover only 84% of all branches.
 
 <img width="1016" alt="cov1 2" src="https://user-images.githubusercontent.com/59832457/131863442-9762465e-671f-4578-8c1a-24288aaab170.png">
+
+Area where my test is not cover is in method `set`. I have to add one more test case to test the situation that user want to set inventory equal to 0
