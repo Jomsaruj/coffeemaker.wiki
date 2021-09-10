@@ -1,4 +1,4 @@
-Since some functionality execute using instance of class Recipe as a parameter. Therefore, we can ensure that all Recipe parameter is a valid recipe. For this reason, I will not check correctness of class Recipe in ```coffeeMakerTest.java```, but I will put it in a separate document. see also [RecipeTest](../wiki/Recipe%20Test)
+Since some functionality execute using instance of class Recipe as a parameter. Therefore, we can ensure that all Recipe parameter is a valid recipe. For this reason, I will not check correctness of class Recipe in ```coffeeMakerTest.java```, but I will put it in a separate test file called recipeTest.java. see also [RecipeTest](../wiki/Recipe%20Test)
 
 ## Test Suits
 
