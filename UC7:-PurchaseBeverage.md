@@ -1,5 +1,3 @@
-## UC7: Flow of Events for the Purchase Beverage Use Case
-
 ### 7.1 Preconditions: 
 * None
 
