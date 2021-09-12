@@ -1,5 +1,9 @@
 Welcome to the coffeemaker wiki!
 
+## Assignment Report
+
+* [List of all test cases with mock recipeBook](../wiki/Test%20cases%20with%20mock%20recipeBook)
+
 ## Assignment Report 2 - code coverage by JaCoCo
 
 * [JaCoCo test report version 1 (before add test cases)](../wiki/Before%20add%20test%20cases)
