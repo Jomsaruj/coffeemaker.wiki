@@ -20,4 +20,4 @@
 
 ```I want to``` add, delete and edit recipe in coffemaker
 
-**So that** I can sell my recipe
+```So that``` I can sell my recipe
