@@ -1,6 +1,10 @@
 Welcome to the coffeemaker wiki!
 
-## Assignment Report
+## Assignment Report 4 - Cucumber
+
+* [List of all tested user stories](../wiki/Tested%20user%20stories)
+
+## Assignment Report 3 - Mocks and Stubs
 
 * [List of all test cases with mock recipeBook](../wiki/Test%20cases%20with%20mock%20recipeBook)
 
